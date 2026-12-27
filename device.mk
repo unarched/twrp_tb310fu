@@ -5,6 +5,7 @@
 #
 
 LOCAL_PATH := device/lenovo/m9
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # A/B OTA configuration
 AB_OTA_POSTINSTALL_CONFIG += \
