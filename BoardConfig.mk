@@ -71,6 +71,9 @@ BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_INCLUDE_DTB_IN_BOOTIMG :=
 endif
 
+# Pass the board boot arguments to the recovery image builder.
+BOARD_RECOVERY_MKBOOTIMG_ARGS := $(BOARD_MKBOOTIMG_ARGS)
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 
